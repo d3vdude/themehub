@@ -1,0 +1,9 @@
+﻿{
+  "themes": [
+    {
+      "name": "Final Fantasy IX",
+      "files": ["ff9-theme_1.pkg", "ff9-theme_2.pkg"],
+      "shot": "ff9.png"
+    }
+  ]
+}
